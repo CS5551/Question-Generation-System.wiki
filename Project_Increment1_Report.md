@@ -1,0 +1,92 @@
+# Team2_Project_Increment1 Report </br>
+Jiaqing Lyu, ClassID: 14		Anh Nguyen, ClassID: 19</br>
+Mohit Tirumala, ClassID: 24	Srujan Tirupally, ClassID: 25</br>
+
+***
+
+# Detailed Designing of Features
+## 1. Used tools and Architecture:
+* This is a Web application which can be run at multi-platform of smart phones
+* Framework: Ionic 1.0.4 & Angular 6.11.3
+* Programming languages: JavaScript, TypeScript, HTML/SCSS
+* Database: Firebase
+*Developement tool: WebStorm<br/>
+## 2. Implemented functions in this increment:
+* Register and Log in
+* Create paper questions by the user himself
+* The question paper will have categories <br/>
+## 3. User stories and use cases:
+### User stories:
+* As a user, I want to register so that I can have an account
+* As a user, I want to log in with my email and password so that I can operate as a signed user.
+* As a user, I want to creat questions for a paper.
+### Use cases:
+#### (1) Use Case Name: Register
+##### Actors: 
+* Unregisted User
+* Management System
+##### Triggers:
+* The user wants to register as a new member.
+##### Post-conditions:
+* The user will have a own account.
+##### Pre-conditions:
+* The user doesn't register before.
+##### Normal Flow:
+1. The user click on "Register"
+2. The user input his email and password
+3. The user click to submit
+4. The system saves the data and return 
+
+#### (2) Use Case Name: Login
+##### Actors: 
+* Unregisted User
+##### Triggers:
+* The user wants to login with email and password.
+##### Post-conditions:
+* The user logs in.
+##### Pre-conditions:
+* The user has an account.
+##### Normal Flow:
+1. The user input email and password
+2. The user click on "confirm"
+3. The system checks the password and email then returns
+#### (3) Use Case Name: Create Questions
+##### Actors: 
+* Unregisted User
+##### Triggers:
+* The user wants to create some questions for the paper.
+##### Post-conditions:
+* The user adds some questions with answers.
+##### Pre-conditions:
+* The user has logged in.
+##### Normal Flow:
+1. The user click on the button to generate questions
+2. The user input the description and selections of questions
+3. The user click on confirm button to submit the question
+4. The system saves the question into database and returns
+# Class diagram and sequence diagram:
+## Class diagram for increment1:<br/>
+![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/972aaaf5-d7b0-4a4d-9f3a-1de8b5c9e73a.jpg)
+## Sequence diagram 
+![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/sequence%20diagram.png)
+# Testing
+1. Login
+* If the box is empty or email is in wrong format:
+![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/test%20login.png)
+* If the password is wrong
+![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/test%20login2.png)
+## Implementation
+# Existing Design/Services/REST API
+# Deployment
+# Screenshots of app running on mobile service
+# Project Management
+## Work Completed:
+### Description
+### Responsibility
+### Time cost(hours)
+### Contribution
+## Work to be completed
+### Description
+### Responsibility
+### Time cost(hours)
+# References
