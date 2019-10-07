@@ -1,6 +1,6 @@
 # Team2_Project_Increment1 Report </br>
-Jiaqing Lyu, ClassID: 14		Anh Nguyen, ClassID: 19</br>
-Mohit Tirumala, ClassID: 24	Srujan Tirupally, ClassID: 25</br>
+Jiaqing Lyu, ClassID: 14		Anh Nguyen, ClassID: 19<br/>
+Mohit Tirumala, ClassID: 24	Srujan Tirupally, ClassID: 25
 
 ***
 
@@ -69,6 +69,26 @@ Mohit Tirumala, ClassID: 24	Srujan Tirupally, ClassID: 25</br>
 ![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/972aaaf5-d7b0-4a4d-9f3a-1de8b5c9e73a.jpg)
 ## Sequence diagram 
 ![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/sequence%20diagram.png)
+
+***
+# Implementation
+## Source code files:
+![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/6.png)
+## Screenshots of app running on mobile service
+### Login page:
+![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/1.png)
+### Register page:
+![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/2.png)
+### Register with email:
+![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/3.png)
+![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/4.png)
+### Add a question
+![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/q1.png)
+### Succeessfully added a question and the question is shown in the list:
+![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/q2.png)
+
+***
+
 # Testing
 1. Login
 * If the box is empty:<br/>
@@ -85,24 +105,17 @@ Mohit Tirumala, ClassID: 24	Srujan Tirupally, ClassID: 25</br>
 
 ***
 
-## Implementation
-### Login page:
-![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/1.png)
-### Register page:
-![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/2.png)
-### Register with email:
-![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/3.png)
-![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/4.png)
-### Add a question
-![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/q1.png)
-### Succeessfully added a question and the question is shown in the list:
-![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/q2.png)
 # Existing Design/Services/REST API
-# Deployment
-# Screenshots of app running on mobile service
+*Firebase database
 # Project Management
 ## Work Completed:
 ### Description
+* The Login function
+* The Register function
+* Add question function
+* List question funcion
+* Basic UI designing
+* Firebase database using
 ### Responsibility
 ### Time cost(hours)
 ### Contribution
@@ -111,3 +124,5 @@ Mohit Tirumala, ClassID: 24	Srujan Tirupally, ClassID: 25</br>
 ### Responsibility
 ### Time cost(hours)
 # References
+* Angular GUI
+* 
