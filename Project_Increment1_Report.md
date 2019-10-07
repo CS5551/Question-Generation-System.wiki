@@ -71,11 +71,32 @@ Mohit Tirumala, ClassID: 24	Srujan Tirupally, ClassID: 25</br>
 ![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/sequence%20diagram.png)
 # Testing
 1. Login
-* If the box is empty or email is in wrong format:
+* If the box is empty:<br/>
 ![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/test%20login.png)
-* If the password is wrong
+* If the email is in bad format:<br/>
 ![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/test%20login2.png)
+2. Register
+* If the password is not valid:<br/>
+![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/test1.png)
+3. Question Creation
+* If the info is not all typed:<br/>
+![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/test2.png)<br/>
+![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/test3.png)
+
+***
+
 ## Implementation
+### Login page:
+![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/1.png)
+### Register page:
+![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/2.png)
+### Register with email:
+![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/3.png)
+![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/4.png)
+### Add a question
+![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/q1.png)
+### Succeessfully added a question and the question is shown in the list:
+![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/q2.png)
 # Existing Design/Services/REST API
 # Deployment
 # Screenshots of app running on mobile service
