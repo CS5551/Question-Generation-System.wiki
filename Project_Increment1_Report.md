@@ -117,12 +117,42 @@ Mohit Tirumala, ClassID: 24	Srujan Tirupally, ClassID: 25
 * Basic UI designing
 * Firebase database using
 ### Responsibility
+* Jiaqing Lyu(class id: 14): Works on diagrams and usecases designing and Testing and documents.
+* Anh Nguyen(class id: 19): Works on app implementation and programming
+* Mohit Tirumala(ClassID: 24):Database and UI design
+* Srujan Tirupally(ClassID: 25):Helps with document and diagram
 ### Time cost(hours)
+* 3 hours on designing classes and use cases
+* 6 hours on programming
+* 1 hour on testing
+* 3 hours on writing report
 ### Contribution
+* Jiaqing Lyu(class id: 14): Works on diagrams and usecases designing and Testing and documents.
+* Anh Nguyen(class id: 19): Works on app implementation and programming
+* Mohit Tirumala(ClassID: 24):Database and UI design
+* Srujan Tirupally(ClassID: 25):Helps with document and diagram
 ## Work to be completed
 ### Description
+#### Functions
+* Question Insertion: User can insert questions with their features: difficulty, subject, chapter, type. This system allows user importing questions from files (.json, .xml, etc). 
+* Random Paper Generator: This system automatically chooses random questions to create paper according to the selected difficulty level.
+* Upload Picture: User can input his own hand-written question paper’ s picture into the system and ask for the generated paper.
+* Image Extraction: The system generates question paper by extracting text information from the picture of user.
+* File Creation: The system exports the question paper in a pdf file.
+* Emailing: The file can be emailed to users.
+#### Documents:
+* 2 realeases' report
 ### Responsibility
+* Jiaqing Lyu(class id: 14):UI designing, front-end, documents.
+* Anh Nguyen(class id: 19): System design, Back-end, API calling, logical method.
+* Mohit Tirumala(ClassID: 24):Database, testing and documents.
+* Srujan Tirupally(ClassID: 25):Debug, help coding and documents.
 ### Time cost(hours)
+* System design: 1 hour
+* Coding methods: 10 hours(estimate)
+* Testing: 2 hour
+* Writing report: 3 hours
 # References
 * Angular GUI
-* 
+* Ionic GUI
+* Firebase documents
