@@ -77,4 +77,8 @@ Mohit Tirumala, ClassID: 24 Srujan Tirupally, ClassID: 25
 ![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/7.png)<br/>
 We added EditQuestion(), DeleteQuestion() and GeneratePaper() functions.
 ## Sequence Diagram:
-
+![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/sequence%20diagram.png)<br/>
+![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/8.png)<br/>
+The process of Edit, Delete and Generation.
+# Implementation
+##
