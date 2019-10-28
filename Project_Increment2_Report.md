@@ -81,4 +81,26 @@ We added EditQuestion(), DeleteQuestion() and GeneratePaper() functions.
 ![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/8.png)<br/>
 The process of Edit, Delete and Generation.
 # Implementation
-##
+## Screenshots of running
+### The new component of paper and question delete/edit
+![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/9.png)<br/>
+### New sidebar with new functions
+![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/10.png)<br/>
+### Question list page with delete and edit button
+![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/11.png)<br/>
+### Edit a question
+![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/12.png)<br/>
+![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/13.png)<br/>
+### Delete a question
+![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/14.png)<br/>
+![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/15.png)<br/>
+### Create a new paper
+![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/16.png)<br/>
+shown in the database:<br/>
+![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/17.png)<br/>
+### paper list
+![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/18.png)<br/>
+
+
+
+
