@@ -153,6 +153,6 @@ Mohit Tirumala, ClassID: 24	Srujan Tirupally, ClassID: 25
 * Testing: 2 hour
 * Writing report: 3 hours
 # References
-* Angular GUI
-* Ionic GUI
+* Angular guide
+* Ionic guide
 * Firebase documents
