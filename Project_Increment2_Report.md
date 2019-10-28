@@ -101,6 +101,62 @@ shown in the database:<br/>
 ### paper list
 ![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/18.png)<br/>
 
+***
+
+# Testing
+### 1. Paper_create():
+![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/19.png)<br/>
+### 2. If any information is not valid in the text area:
+![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/20.png)<br/>
+![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/21.png)<br/>
+
+***
+# Existing Design/Services/REST API
+## Firebase
+
+***
+# Project Management
+## Work Completed:
+### Description:
+* The question-edit function
+* The question-delete function
+* The paper-generation function
+* The paper-list function
+* Logic in database design
+### Responsibility:
+* Jiaqing Lyu(class id: 14): Diagram desig, usecases design, wiki and document writing 
+* Anh Nguyen(class id: 19): Works on app implementation and programming
+* Mohit Tirumala(ClassID: 24):Database and UI design
+* Srujan Tirupally(ClassID: 25):Helps with document and diagram
+### Time cost(hours):
+* 2 days on designing diagrams and logic in the project
+* 7 days on programming
+* 1 day for testing
+* 2 days for writing documents
+### Contribution:
+* Jiaqing Lyu(class id: 14): Diagram desig, usecases design, wiki and document writing 
+* Anh Nguyen(class id: 19): Works on app implementation and programming
+* Mohit Tirumala(ClassID: 24):Database and UI design
+* Srujan Tirupally(ClassID: 25):Helps with document and diagram
+## Work to be completed:
+### Description:
+#### Functions:
+* Paper: Show the paper details, with questions inside
+* Random generation: Generate a paper randomly with the questions
+* Upload Picture: User can input his own hand-written question paper’ s picture into the system and ask for the generated paper.
+* Image Extraction: The question will be extracted from the picture uploaded by the user.
+### Responsibility:
+* Jiaqing Lyu(class id: 14): Diagram desig, usecases design, wiki and document writing 
+* Anh Nguyen(class id: 19): Works on app implementation and programming
+* Mohit Tirumala(ClassID: 24):Database and UI design
+* Srujan Tirupally(ClassID: 25):Helps with document and diagram
+### Time cost:
+* System and diagrams design: 2 days
+* Programming&Coding: 8 days
+* Testing: 2 days
+* Report and wiki: 2 days
+*** 
+
 
 
 
