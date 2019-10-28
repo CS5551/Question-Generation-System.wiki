@@ -156,7 +156,10 @@ shown in the database:<br/>
 * Testing: 2 days
 * Report and wiki: 2 days
 *** 
-
+# Reference
+* Angular guide
+* Ionic guide
+* Firebase guide
 
 
 
