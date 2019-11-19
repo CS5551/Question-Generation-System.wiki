@@ -5,7 +5,7 @@ Mohit Tirumala, ClassID: 24 Srujan Tirupally, ClassID: 25
 ***
 # Detailed Designing of Features
 ## 1. Tools used and Architecture:
-* Ionic 1.0.4
+* Ionic 5.0.4
 * Angular 6.11.3
 * WebStorm
 * Firebase database
