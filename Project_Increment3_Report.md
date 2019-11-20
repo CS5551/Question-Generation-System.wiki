@@ -88,14 +88,14 @@ Mohit Tirumala, ClassID: 24 Srujan Tirupally, ClassID: 25
 2. The user clicks on "download PDF" button
 3. The system will return a PDF of the paper chosen by the user
 # Class Diagram & Sequence Diagram
-## Class Diagram for increment3:
+## Class Diagram for increment 3:
 ![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/22.png)<br/>
 We added GetQuestion(),CreatePDF(), DownloadPDF() and textOCR() functions.
 ## Sequence Diagram:
+* The process of get question json file and create/download PDF file.<br/>
 ![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/23.png)<br/>
-The process of get question json file and create/download PDF file
+* The process of using OCR to get text.<br/>
 ![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/24.png)<br/>
-The process of using OCR to get text
 # Implementation
 ## Screenshots of running
 ### The new component of OCR 
@@ -103,15 +103,32 @@ The process of using OCR to get text
 ![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/26.png)<br/>
 ### Using OCR
 ![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/27.png)<br/>
+* Select an image.<br/>
 ![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/28.png)<br/>
-select an image
+* Get the text.<br/>
 ![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/29.png)<br/>
-get the text
 ### Create/download PDF
+* Click on the create button.<br/>
 ![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/30.png)<br/>
-clic on the create button
+* Click on the download button and get the pdf file<br/>
 ![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/31.png)<br/>
-cilck on the download button and get the pdf file
+
+### Import and export questions
+* Click on "Export Questions" button<br/>
+![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/export.PNG)<br/>
+
+* Select json file to import questions<br/>
+![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/import1.PNG)<br/>
+
+* List of questions in json file<br/>
+![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/import2.PNG)<br/>
+
+* Select questions<br/>
+![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/import3.PNG)<br/>
+
+* Result: selected questions are added <br/>
+![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/import4.PNG)<br/>
+
 ### Newly designed UI
 ![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/32.png)<br/>
 ![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/33.png)<br/>
