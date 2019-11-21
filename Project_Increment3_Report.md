@@ -171,7 +171,7 @@ We added GetQuestion(),CreatePDF(), DownloadPDF() and textOCR() functions.
 ### Contribution:
 * Jiaqing Lyu(class id: 14): OCR page implementation, UI redesign, Diagram design, usecases design, wiki and document writing 
 * Anh Nguyen(class id: 19): Get_question function implementation, pre-work bug-fixing, usecases design
-* Mohit Tirumala(ClassID: 24):
+* Mohit Tirumala(ClassID: 24): Testing and Documentation helping.
 * Srujan Tirupally(ClassID: 25):PDF create and PDF download
 ## Work to be completed:
 ### Description:
@@ -182,8 +182,8 @@ We added GetQuestion(),CreatePDF(), DownloadPDF() and textOCR() functions.
 ### Responsibility:
 * Jiaqing Lyu(class id: 14): OCR jobs, class diagrams, UI design
 * Anh Nguyen(class id: 19): Bug fixing, Help generation function
-* Mohit Tirumala(ClassID: 24):
-* Srujan Tirupally(ClassID: 25):
+* Mohit Tirumala(ClassID: 24): Helps with presentation.
+* Srujan Tirupally(ClassID: 25): Helps with presentation.
 ### Time cost:
 * System and diagrams design: 2 days
 * Programming&Coding: 8 days
