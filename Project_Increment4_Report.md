@@ -44,7 +44,7 @@ Mohit Tirumala, ClassID: 24 Srujan Tirupally, ClassID: 25
 We added GenerateQuestion() functions.
 ## Sequence Diagram:
 * The process of generating questions from text.<br/>
-![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/sequence diagram.png)<br/>
+![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/sequence%20diagram.png)<br/>
 # Implementation
 ## Screenshots of running
 ### Generate questions
