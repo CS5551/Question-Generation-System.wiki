@@ -87,8 +87,10 @@ This API is implemented using Python and Flask Framework and deployed using Goog
 * Anh Nguyen(class id: 19): Generate_question function implementation, pre-work bug-fixing, usecases design
 * Mohit Tirumala(ClassID: 24): Testing and Documentation helping.
 * Srujan Tirupally(ClassID: 25):PDF create and PDF download
-## Work to be completed:
+## Future work:
 ### Description:
+* Generate questions automatically by the keyword 
+* Gathering data from the Internet for the question papers
 #### Functions: 
 ### Responsibility:
 * Jiaqing Lyu(class id: 14): class diagrams, UI design
@@ -96,8 +98,8 @@ This API is implemented using Python and Flask Framework and deployed using Goog
 * Mohit Tirumala(ClassID: 24): Helps with presentation.
 * Srujan Tirupally(ClassID: 25): Helps with presentation.
 ### Time cost:
-* System and diagrams design: 2 days
-* Programming&Coding: 8 days
+* System and diagrams design: 1 day
+* Programming&Coding: 4 days
 * Testing: 2 days
 * Report and wiki: 2 days
 *** 
