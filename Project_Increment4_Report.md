@@ -40,11 +40,11 @@ Mohit Tirumala, ClassID: 24 Srujan Tirupally, ClassID: 25
 3. The system will return a list of generated questions.
 # Class Diagram & Sequence Diagram
 ## Class Diagram for increment 4:
-![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/22.png)<br/>
+![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/uml_4.png)<br/>
 We added GenerateQuestion() functions.
 ## Sequence Diagram:
 * The process of generating questions from text.<br/>
-![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/23.png)<br/>
+![](https://github.com/CS5551/Question-Generation-System/blob/master/pic/sequence diagram.png)<br/>
 # Implementation
 ## Screenshots of running
 ### Generate questions
